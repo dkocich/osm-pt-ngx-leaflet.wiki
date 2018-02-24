@@ -1,7 +1,16 @@
+# Wiki homepage
+
 Welcome to the osm-pt-ngx-leaflet wiki!
 
+## Basic info
 This page serves as a crossroad to several other pages:
-- To view a live version of the app http://osm-pt.herokuapp.com/
-- To view a GSOC progress/development blog go to [osm-pt on blogspot.com](https://osm-pt.blogspot.com)
-- To view a general overview of the application go to [Architecture Page](https://github.com/dkocich/osm-pt-ngx-leaflet/wiki/Architecture)
-- To view printable user's documentation please go to [this Google document](https://goo.gl/w5Dvf2)
+- to read GSOC2017 progress/development blog go to [osm-pt on blogspot.com](https://osm-pt.blogspot.com)
+- to read a general overview of the application go to [Architecture Page](https://github.com/dkocich/osm-pt-ngx-leaflet/wiki/Architecture)
+- to read printable user's documentation please go to [this Google document](https://goo.gl/w5Dvf2)
+
+## Deployment
+
+You can access deployment of:
+- stable version (`master` branch) at [osm-pt.herokuapp.com](osm-pt.herokuapp.com)
+- latest version (`develop` branch) at [osm-pt-dev.herokuapp.com](osm-pt-dev.herokuapp.com)
+- any other change with active PR - `osm-pt-pr-<PRNUMBER>.herokuapp.com/` (it can be disabled after few days of PR inactivity)
