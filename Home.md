@@ -18,8 +18,8 @@ You can access deployment of:
 ## Code analysis
 
 There are few tools enabled to analyze project code (also available from the README.md file). Suggestions from these tools can be a good place to get started for new contributors.
-- CodeBeat
-  - master branch https://codebeat.co/projects/github-com-dkocich-osm-pt-ngx-leaflet-master
-  - develop branch https://codebeat.co/projects/github-com-dkocich-osm-pt-ngx-leaflet-develop
-- Codacy (switch branches in the top left corner) https://app.codacy.com/app/dkocich/osm-pt-ngx-leaflet/dashboard
-- BetterCodeHub (available only for registered users - ask me for the access) https://bettercodehub.com/results/dkocich/osm-pt-ngx-leaflet
+- **CodeBeat**
+  - `master` branch https://codebeat.co/projects/github-com-dkocich-osm-pt-ngx-leaflet-master
+  - `develop` branch https://codebeat.co/projects/github-com-dkocich-osm-pt-ngx-leaflet-develop
+- **Codacy** (switch branches in the top left corner) https://app.codacy.com/app/dkocich/osm-pt-ngx-leaflet/dashboard
+- **BetterCodeHub** (available only for registered users - ask me for the access) https://bettercodehub.com/results/dkocich/osm-pt-ngx-leaflet
