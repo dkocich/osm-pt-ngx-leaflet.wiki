@@ -1,1 +1,2 @@
 - PO editor is used to translate strings used in the project. Anyone can join and help here https://poeditor.com/projects/view?id=161639
+- all translation files should be committed to assets/i18n https://github.com/dkocich/osm-pt-ngx-leaflet/blob/develop/public_src/assets/i18n/en.json
