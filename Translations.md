@@ -1,0 +1,1 @@
+- PO editor is used to translate strings used in the project. Anyone can join and help here https://poeditor.com/projects/view?id=161639
