@@ -1,4 +1,4 @@
-The development was supported by Google during the [Google Summer of Code 2017](https://summerofcode.withgoogle.com/) for [OpenStreetMap](https://www.openstreetmap.org/) organization.
+The development was supported by Google during the [Google Summer of Code 2017 and 2018](https://summerofcode.withgoogle.com/) for [OpenStreetMap](https://www.openstreetmap.org/) organization.
 
 - Big Thanks to the project's mentors - [Zverik](https://github.com/zverik) ([OSM](https://wiki.openstreetmap.org/wiki/User:Zverik)) and [Polyglot](https://github.com/PolyglotOpenstreetmap) ([OSM](https://wiki.openstreetmap.org/wiki/User:Polyglot)) who were very helpful during the development.
 
